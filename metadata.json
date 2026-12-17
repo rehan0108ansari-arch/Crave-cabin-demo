@@ -1,0 +1,6 @@
+{
+  "name": "Crave Cabin",
+  "description": "Crave Cabin - Fast food and casual dining in Mumbra, Thane",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
